@@ -1,0 +1,15 @@
+{
+  "workload_arrival_rate_rps": 100.0,
+  "completed_requests": 96,
+  "experiment_duration_s": 231.8528139302507,
+  "output_throughput_tokens_s": 105.99828220067799,
+  "candidate_exp3_arrival_rate_rps": 0.4968669478156781,
+  "method": "1.2 * observed completed requests per second under a saturated high-cache continuous run",
+  "model_kv": {
+    "num_hidden_layers": 36,
+    "num_key_value_heads": 8,
+    "head_dim": 128,
+    "bytes_per_element": 2,
+    "kv_bytes_per_token": 147456
+  }
+}

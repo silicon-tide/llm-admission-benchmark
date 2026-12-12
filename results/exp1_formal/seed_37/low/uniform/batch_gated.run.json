@@ -1,0 +1,19 @@
+{
+  "seed": 37,
+  "arrival_rate_rps": 0.375,
+  "workload": "uniform",
+  "policy": "batch_gated",
+  "request_count": 240,
+  "input_length": 512,
+  "uniform_output_length": 128,
+  "mixed_output_lengths": [
+    32,
+    224
+  ],
+  "batch_size": 8,
+  "model": "models/Qwen3-8B",
+  "base_url": "http://127.0.0.1:8000",
+  "gpu_index": 3,
+  "started_unix": 1796663704.5744016,
+  "finished_unix": 1796664321.339566
+}

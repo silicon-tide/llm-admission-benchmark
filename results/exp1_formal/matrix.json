@@ -1,0 +1,34 @@
+{
+  "experiment": "exp1_output_length_heterogeneity",
+  "seeds": [
+    11,
+    23,
+    37
+  ],
+  "arrival_rates_rps": {
+    "high": 1.25,
+    "low": 0.375
+  },
+  "request_count_per_run": 240,
+  "input_length": 512,
+  "uniform_output_length": 128,
+  "mixed_output_lengths": {
+    "short_count": 120,
+    "short": 32,
+    "long": 224
+  },
+  "policies": [
+    "continuous",
+    "batch_gated"
+  ],
+  "batch_size": 8,
+  "model": "models/Qwen3-8B",
+  "base_url": "http://127.0.0.1:8000",
+  "gpu_index": 3,
+  "started_unix": 1796655496.4623058,
+  "pilot_calibration": {
+    "candidate_high_rate_rps": 1.25,
+    "low_rate_fraction": 0.3
+  },
+  "finished_unix": 1796665550.0999572
+}

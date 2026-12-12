@@ -1,0 +1,13 @@
+{
+  "experiment": "formal",
+  "seed": 11,
+  "arrival_rate_name": "high",
+  "arrival_rate_rps": 1.25,
+  "policy": "batch_gated",
+  "request_count": 240,
+  "batch_size": 8,
+  "model": "models/Qwen3-8B",
+  "gpu_index": 3,
+  "started_unix": 1796699203.3354743,
+  "finished_unix": 1796699403.3250918
+}

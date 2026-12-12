@@ -1,0 +1,50 @@
+{
+  "model_kv": {
+    "num_hidden_layers": 36,
+    "num_key_value_heads": 8,
+    "head_dim": 128,
+    "bytes_per_element": 2,
+    "kv_bytes_per_token": 147456
+  },
+  "block_size_tokens": 16,
+  "low": {
+    "requested_kv_cache_bytes": 1342177280,
+    "reported_kv_cache_tokens": 9088,
+    "actual_capacity_gib_from_model_formula": 1.248046875,
+    "probe_continuous": {
+      "planned_requests": 8,
+      "successful_requests": 8,
+      "failed_requests": 0,
+      "output_tokens": 2048,
+      "output_throughput_tokens_s": 64.4274908888334,
+      "ttft_p50_s": 12.854086000714744,
+      "ttft_p95_s": 25.073623929067743,
+      "e2e_p50_s": 20.113834830243434,
+      "e2e_p95_s": 31.77994762164284,
+      "slo_attainment": null,
+      "slo_note": "TPOT is not available from chunked text SSE; do not infer SLO attainment",
+      "tpot_available": false,
+      "tpot_note": "SSE text chunks are not guaranteed to correspond one-to-one with tokens"
+    }
+  },
+  "high": {
+    "requested_kv_cache_bytes": 2684354560,
+    "reported_kv_cache_tokens": 18192,
+    "actual_capacity_gib_from_model_formula": 2.498291015625,
+    "probe_continuous": {
+      "planned_requests": 8,
+      "successful_requests": 8,
+      "failed_requests": 0,
+      "output_tokens": 2048,
+      "output_throughput_tokens_s": 106.6640100927603,
+      "ttft_p50_s": 6.3399997863548965,
+      "ttft_p95_s": 12.059542095183623,
+      "e2e_p50_s": 15.20164813730895,
+      "e2e_p95_s": 19.192445253848327,
+      "slo_attainment": null,
+      "slo_note": "TPOT is not available from chunked text SSE; do not infer SLO attainment",
+      "tpot_available": false,
+      "tpot_note": "SSE text chunks are not guaranteed to correspond one-to-one with tokens"
+    }
+  }
+}

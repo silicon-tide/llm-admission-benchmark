@@ -1,0 +1,25 @@
+{
+  "experiment": "exp3_kv_cache_capacity",
+  "model": "models/Qwen3-8B",
+  "model_kv": {
+    "num_hidden_layers": 36,
+    "num_key_value_heads": 8,
+    "head_dim": 128,
+    "bytes_per_element": 2,
+    "kv_bytes_per_token": 147456
+  },
+  "kv_cache_low_gib": 1.25,
+  "kv_cache_high_gib": 2.5,
+  "arrival_rate_rps": 0.4968669478156781,
+  "seeds": [
+    11,
+    23,
+    37
+  ],
+  "request_count": 96,
+  "prompt_tokens": 4096,
+  "output_tokens": 256,
+  "max_num_seqs": 8,
+  "started_unix": 1796704777.0927467,
+  "finished_unix": 1796708763.759189
+}

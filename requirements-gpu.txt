@@ -1,0 +1,2 @@
+# GPU server used for the reported experiments: driver 575.57.08 (CUDA 12.9 capable).
+vllm==0.11.2

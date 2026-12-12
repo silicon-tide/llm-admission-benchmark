@@ -1,0 +1,25 @@
+{
+  "dataset_repo": "anon8231489123/ShareGPT_Vicuna_unfiltered",
+  "dataset_file": "ShareGPT_V3_unfiltered_cleaned_split.json",
+  "dataset_revision": "192ab2185289094fc556ec8ce5ce1e8e587154ca",
+  "dataset_sha256": "35f0e213ce091ed9b9af2a1f0755e9d39f9ccec34ab281cd4ca60d70f6479ba4",
+  "tokenizer_model": "models/Qwen3-8B",
+  "eligible_records": 32733,
+  "input_token_limits": [
+    16,
+    2048
+  ],
+  "output_token_limits": [
+    16,
+    256
+  ],
+  "pilot_count": 60,
+  "pilot_seed": 101,
+  "formal_sample_count": 240,
+  "formal_records_reused_across_seeds": true,
+  "arrival_rates_rps": {
+    "high": 1.25,
+    "low": 0.375
+  },
+  "selection": "seeded random sample without replacement across pilot/formal splits"
+}

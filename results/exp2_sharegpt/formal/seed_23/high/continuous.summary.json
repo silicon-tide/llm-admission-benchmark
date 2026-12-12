@@ -1,0 +1,15 @@
+{
+  "planned_requests": 240,
+  "successful_requests": 240,
+  "failed_requests": 0,
+  "output_tokens": 34339,
+  "output_throughput_tokens_s": 165.80899985673668,
+  "ttft_p50_s": 0.05145958958714658,
+  "ttft_p95_s": 0.300756497330525,
+  "e2e_p50_s": 3.8375908263219145,
+  "e2e_p95_s": 6.451502240547924,
+  "slo_attainment": null,
+  "slo_note": "TPOT is not available from chunked text SSE; do not infer SLO attainment",
+  "tpot_available": false,
+  "tpot_note": "SSE text chunks are not guaranteed to correspond one-to-one with tokens"
+}
